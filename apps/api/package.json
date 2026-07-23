@@ -58,7 +58,7 @@
     "formidable": "^3.5.4",
     "jsonwebtoken": "^9.0.2",
     "minimist": "^1.2.8",
-    "mongodb": "^7.2.0",
+    "mongodb": "^7.5.0",
     "nodemailer": "^7.0.12",
     "swagger-jsdoc": "^6.2.8",
     "swagger-ui-express": "^5.0.1"
